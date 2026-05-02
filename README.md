@@ -124,6 +124,14 @@ dotnet run --project src/SpanMemoryDemo/SpanMemoryDemo.csproj -c Release -- --be
 
 Results are printed to the console and saved to `BenchmarkDotNet.Artifacts/` as HTML, markdown, and CSV.
 
+### Actual benchmark results
+
+The latest benchmark markdown reports are tracked in this repository:
+
+- [LineSearchBenchmarks results](Benchmark.Results/SpanMemoryDemo.Benchmarks.LineSearchBenchmarks-report-github.md)
+- [FieldExtractionBenchmarks results](Benchmark.Results/SpanMemoryDemo.Benchmarks.FieldExtractionBenchmarks-report-github.md)
+- [AsyncPipelineBenchmarks results](Benchmark.Results/SpanMemoryDemo.Benchmarks.AsyncPipelineBenchmarks-report-github.md)
+
 ### Print usage
 
 ```bash
